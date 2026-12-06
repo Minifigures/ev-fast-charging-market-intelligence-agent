@@ -11,3 +11,7 @@ deliverables/*.html
 
 # never commit environment files
 .env*
+
+# Keys / certs (security sweep)
+*.pem
+*.key
